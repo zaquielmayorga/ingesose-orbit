@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ingeniería industrial, baja tensión, certificación energética y fotovoltaica. Ingesose trabaja con empresas, particulares y comunidades en Barcelona.">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>Ingesose · Ingeniería industrial y energía</title>
+  <link rel="icon" href="../assets/favicon.jpg">
+  <link rel="preload" href="../assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="studio.css">
+  <script src="studio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inicio">Ir al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio"><img src="../assets/marca.png" alt="Ingesose, inicio" width="250" height="93"></a>
+      <nav class="navigation" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Sobre nosotros</a>
+      </nav>
+      <a class="button button-outline" href="#contacto">Contacto</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="journey" aria-labelledby="journey-title">
+      <div class="journey-pin">
+        <div class="journey-copy">
+          <p class="eyebrow place">Ingeniería industrial · Barcelona</p>
+          <h1 id="journey-title">Del plano <br>a la <em>planta.</em></h1>
+          <p class="lead">Automatización industrial y soluciones energéticas para empresas, viviendas y comunidades de vecinos.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#servicios">Ver servicios</a>
+            <a class="consult" href="#contacto">Consultar un proyecto</a>
+          </div>
+        </div>
+        <div class="reel">
+          <ol class="track" aria-label="Áreas de trabajo de Ingesose">
+            <li><figure><div class="frame"><img src="../assets/portada.jpg" alt="Planos, portátil y casco en una mesa de trabajo"></div>
+              <figcaption><span class="frame-number" aria-hidden="true">01</span><div><h2>Proyecto eléctrico</h2><p>Cálculo, documentación y legalización de instalaciones de baja tensión.</p></div></figcaption>
+            </figure></li>
+            <li><figure><div class="frame"><img src="../assets/industria.webp" alt="Brazo robótico en una línea de producción"></div>
+              <figcaption><span class="frame-number" aria-hidden="true">02</span><div><h2>Automatización industrial</h2><p>Programación de PLC, HMI y SCADA para controlar procesos industriales.</p></div></figcaption>
+            </figure></li>
+            <li><figure><div class="frame"><img src="../assets/granja-solar.jpg" alt="Instalación de paneles solares en una cubierta"></div>
+              <figcaption><span class="frame-number" aria-hidden="true">03</span><div><h2>Autoconsumo solar</h2><p>Diseño e instalación de sistemas fotovoltaicos para empresas y viviendas.</p></div></figcaption>
+            </figure></li>
+          </ol>
+          <div class="reel-controls" hidden aria-label="Seleccionar área de trabajo">
+            <button type="button" aria-label="Ver proyecto eléctrico">01</button>
+            <button type="button" aria-label="Ver automatización industrial">02</button>
+            <button type="button" aria-label="Ver autoconsumo solar">03</button>
+            <span class="meter" aria-hidden="true"><i></i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section wrap" id="servicios" aria-labelledby="services-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow section-label">Servicios</p>
+          <h2 id="services-title">Ingeniería y energía.</h2>
+        </div>
+        <p>Del cálculo y el diseño a la puesta en marcha. Nos ocupamos también de los trámites y la legalización que requiere tu instalación.</p>
+      </div>
+
+      <div class="service-picker" aria-label="Ver servicios por tipo de cliente" hidden>
+        <button type="button" aria-pressed="true" aria-controls="empresas" data-audience="empresas">Empresas</button>
+        <button type="button" aria-pressed="false" aria-controls="particulares" data-audience="particulares">Particulares</button>
+      </div>
+
+      <section class="service-group" id="empresas" aria-labelledby="empresas-title">
+        <h3 class="group-title" id="empresas-title">Para empresas</h3>
+        <div class="service-list">
+          <article class="service-card">
+            <img src="../assets/industria.webp" width="800" height="500" alt="" loading="lazy">
+            <div class="card-body">
+              <h4>Ingeniería industrial</h4>
+              <p>Automatización de procesos, esquemas y armarios eléctricos e instalaciones industriales.</p>
+              <details>
+                <summary>Detalles sobre automatización</summary>
+                <p>Programamos PLC, HMI y SCADA e integramos comunicaciones PROFIBUS, MODBUS y PROFINET. Incorporamos acceso remoto seguro para el control y la asistencia.</p>
+                <p>Trabajamos en sectores como alimentación, envasado, tratamiento de aguas, reciclaje, química, plásticos, farmacia y metalurgia.</p>
+                <a class="text-link" href="#contacto" data-interest="Ingeniería industrial">Consultar este servicio</a>
+              </details>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="../assets/baja-tension.jpg" width="500" height="500" alt="" loading="lazy">
+            <div class="card-body">
+              <h4>Proyectos de baja tensión</h4>
+              <p>Cálculo, redacción, tramitación y legalización de instalaciones eléctricas. Proyectos visados.</p>
+              <details>
+                <summary>Detalles sobre baja tensión</summary>
+                <p>Preparamos memoria, planos, cálculos de cableado y protecciones, presupuesto y condiciones de instalación. Gestionamos la documentación para la puesta en servicio.</p>
+                <a class="text-link" href="#contacto" data-interest="Proyectos de baja tensión">Consultar este servicio</a>
+              </details>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="../assets/certificacion.jpg" width="500" height="500" alt="" loading="lazy">
+            <div class="card-body">
+              <h4>Certificación energética</h4>
+              <p>Certificados de eficiencia energética para locales, edificios terciarios y naves industriales.</p>
+              <details>
+                <summary>Detalles sobre certificación</summary>
+                <p>Visitamos el inmueble para recoger datos. El certificado indica su calificación, de la A a la G, e incluye propuestas de mejora del consumo y las emisiones.</p>
+                <a class="text-link" href="#contacto" data-interest="Certificación energética para empresas">Consultar este servicio</a>
+              </details>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="../assets/fotovoltaica.jpg" width="500" height="500" alt="" loading="lazy">
+            <div class="card-body">
+              <h4>Sistemas fotovoltaicos</h4>
+              <p>Proyectos de autoconsumo solar para naves, edificios terciarios y explotaciones agrarias.</p>
+              <details>
+                <summary>Detalles sobre autoconsumo</summary>
+                <p>Dimensionamos, diseñamos e instalamos el sistema. Gestionamos la legalización y los trámites con ayuntamientos, distribuidoras y comercializadoras, así como las solicitudes de subvención que procedan.</p>
+                <a class="text-link" href="#contacto" data-interest="Sistemas fotovoltaicos para empresas">Consultar este servicio</a>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="service-group" id="particulares" aria-labelledby="particulares-title">
+        <h3 class="group-title" id="particulares-title">Para particulares</h3>
+        <div class="service-list">
+          <article class="service-card">
+            <img src="../assets/vivienda.webp" width="500" height="500" alt="" loading="lazy">
+            <div class="card-body">
+              <h4>Certificación energética</h4>
+              <p>Certificados de eficiencia energética de viviendas y edificios residenciales.</p>
+              <details>
+                <summary>Detalles sobre certificación</summary>
+                <p>Concertamos una visita para evaluar el inmueble. El certificado recoge su calificación energética y propone medidas para mejorarla.</p>
+                <a class="text-link" href="#contacto" data-interest="Certificación energética de viviendas">Consultar este servicio</a>
+              </details>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="../assets/comunidad.webp" width="800" height="500" alt="" loading="lazy">
+            <div class="card-body">
+              <h4>Placas solares</h4>
+              <p>Instalaciones fotovoltaicas de autoconsumo para viviendas y comunidades de vecinos.</p>
+              <details>
+                <summary>Detalles sobre placas solares</summary>
+                <p>Nos ocupamos del cálculo, el diseño, la instalación, la tramitación y la legalización del sistema.</p>
+                <a class="text-link" href="#contacto" data-interest="Placas solares para viviendas y comunidades">Consultar este servicio</a>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="about" id="nosotros" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <div class="about-visual">
+          <img src="../assets/portada.jpg" width="1024" height="576" alt="Profesional revisando planos con un portátil y un casco de obra" loading="lazy">
+          <div class="experience"><strong>+20</strong><span>años de experiencia<br>en ingeniería industrial</span></div>
+        </div>
+        <div class="about-content">
+          <p class="eyebrow section-label">Sobre nosotros</p>
+          <h2 id="about-title">De la idea a<br>la instalación.</h2>
+          <p>Ingesose se constituyó en 2018. Nuestro equipo suma más de dos décadas de experiencia en ingeniería industrial y automatización de procesos. Esa experiencia se extiende hoy a la certificación energética, la baja tensión y el autoconsumo solar.</p>
+          <dl class="principles">
+            <div><dt>Eficiencia energética</dt><dd>Soluciones orientadas a reducir el consumo y el gasto en energía.</dd></div>
+            <div><dt>Flexibilidad</dt><dd>Adaptamos el proyecto a tus necesidades y ofrecemos asistencia remota.</dd></div>
+            <div><dt>Llave en mano</dt><dd>Nos encargamos del proyecto y de las gestiones necesarias para completarlo.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contacto" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div class="contact-copy">
+          <p class="eyebrow section-label">Contacto</p>
+          <h2 id="contact-title">Hablemos.</h2>
+          <p>Te ayudamos a definir qué necesita tu instalación y a tramitar el proyecto.</p>
+          <address>
+            <div><span class="eyebrow">Teléfono</span><a href="tel:+34636807201">+34 636 807 201</a></div>
+            <div><span class="eyebrow">Correo</span><a href="mailto:rsanchez@ingesose.com">rsanchez@ingesose.com</a></div>
+            <div><span class="eyebrow">Oficina</span><a href="https://maps.google.com/?q=Carrer+d%27Antoni+Puigverd+1%2C+08930+Sant+Adri%C3%A0+de+Bes%C3%B2s%2C+Barcelona">C/ Antoni Puigverd 1, 2.º B<br>08930 Sant Adrià del Besòs, Barcelona</a></div>
+          </address>
+        </div>
+
+        <div class="contact-panel">
+          <form id="contact-form" hidden>
+            <h3>Prepara tu consulta</h3>
+            <p class="form-intro">Al continuar, se abrirá un borrador en tu aplicación de correo para que puedas revisarlo y enviarlo.</p>
+            <div class="form-grid">
+              <label>Nombre<input name="nombre" autocomplete="name" maxlength="100" required></label>
+              <label>Correo electrónico<input name="email" type="email" autocomplete="email" maxlength="150" required></label>
+              <label>Tipo de cliente
+                <select name="tipo" required>
+                  <option value="">Selecciona una opción</option>
+                  <option>Empresa</option>
+                  <option>Particular</option>
+                  <option>Comunidad de vecinos</option>
+                </select>
+              </label>
+              <label>Empresa <span>(opcional)</span><input name="empresa" autocomplete="organization" maxlength="100"></label>
+              <label class="form-full">Población <span>(opcional)</span><input name="poblacion" autocomplete="address-level2" maxlength="90"></label>
+              <label class="form-full">Mensaje<textarea name="mensaje" rows="4" maxlength="1200" required></textarea></label>
+            </div>
+            <button type="submit" class="button button-primary">Abrir en mi correo</button>
+            <p id="contact-status" class="form-status" role="status"></p>
+          </form>
+          <noscript><a class="button button-primary" href="mailto:rsanchez@ingesose.com">Escribir a Ingesose</a></noscript>
+          <p class="form-footer"><a href="https://ingesose.com/contacto/">Formulario de la web oficial</a><a href="https://ingesose.com/politica-privacidad/">Política de privacidad</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#inicio"><img src="../assets/marca-clara.png" alt="Ingesose, volver al inicio" width="250" height="93" loading="lazy"></a>
+      <p>© Ingesose S.L.</p>
+      <nav aria-label="Información legal y redes">
+        <a href="https://ingesose.com/aviso-legal/">Aviso legal</a>
+        <a href="https://ingesose.com/politica-privacidad/">Privacidad</a>
+        <a href="https://ingesose.com/politica-de-cookies/">Cookies</a>
+        <a href="https://ingesose.com/declaracion-de-accesibilidad/">Accesibilidad</a>
+        <a href="https://ingesose.com/agradecimientos/">Agradecimientos</a>
+        <a href="https://www.linkedin.com/in/rodolfo-s%C3%A1nchez-rojas-7269b348/">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
